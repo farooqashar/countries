@@ -23,28 +23,28 @@ function Home() {
   return (
     <div>
       <h1>Countries</h1>
-      <p class="text-info">
+      <p className="text-info">
         This site allows users to query a specific country for more information
         in addition to viewing mass information all at once.
       </p>
       <br />
       <br />
       <Link to="/query">
-        <button class="btn btn-primary">Query A Country</button>
+        <button className="btn btn-primary">Query A Country</button>
       </Link>
       <br />
       <br />
 
       <div>
-        {loading && <h3 class="text-warning">Loading...</h3>}
-        {error && <h3 class="text-danger">Error: {error.message} </h3>}
+        {loading && <h3 className="text-warning">Loading...</h3>}
+        {error && <h3 className="text-danger">Error: {error.message} </h3>}
         {data &&
           data.countries.map((each_country, key) => {
             return (
               <div key={key}>
                 <Card variant="outlined">
                   <CardContent>
-                    <h2 class="text-danger">
+                    <h2 className="text-danger">
                       {each_country.name} {each_country.emoji}
                     </h2>
 

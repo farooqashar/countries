@@ -21,22 +21,22 @@ function Query() {
 
   return (
     <div>
-      {error && <h3 class="text-danger">Error: {error.message} </h3>}
+      {error && <h3 className="text-danger">Error: {error.message} </h3>}
 
       <div>
         <h1>Query A Country</h1>
-        <p class="text-info">
+        <p className="text-info">
           Query A Country By Entering A Relevant Country Code Below!
         </p>
 
         <div>
           <Link to="/">
-            <button class="btn btn-primary">Go Back</button>
+            <button className="btn btn-primary">Go Back</button>
           </Link>
         </div>
         <br />
 
-        <div class="form-group">
+        <div className="form-group">
           <label className="form-label" htmlFor="code">
             Country Code:
           </label>
@@ -46,17 +46,17 @@ function Query() {
             rows="1"
             cols="47"
             required
-            class="form-control"
+            className="form-control"
             onChange={(event) => setCountryCode(event.target.value)}
             type="text"
             placeholder="Enter A Country Code Here"
           ></input>
         </div>
 
-        <div class="form-group">
+        <div className="form-group">
           <button
             type="submit"
-            class="btn btn-danger"
+            className="btn btn-danger"
             onClick={() => {
               handleSubmit({ variables: { code: countryCode.toUpperCase() } });
             }}
@@ -69,13 +69,13 @@ function Query() {
       <div>
         {data && (
           <>
-            <h2 class="eachl">
+            <h2 className="eachl">
               {data.country.name} {data.country.emoji}
             </h2>
-            <h4 class="ssm">Capital: {data.country.capital}</h4>
-            <h4 class="ssm">Currency: {data.country.currency}</h4>
-            <h4 class="ssm">Country Code: {data.country.code}</h4>
-            <h4 class="ssm">Phone Extension: {data.country.phone}</h4>
+            <h4 className="ssm">Capital: {data.country.capital}</h4>
+            <h4 className="ssm">Currency: {data.country.currency}</h4>
+            <h4 className="ssm">Country Code: {data.country.code}</h4>
+            <h4 className="ssm">Phone Extension: {data.country.phone}</h4>
           </>
         )}
       </div>
