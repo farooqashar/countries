@@ -1,8 +1,8 @@
 import "./App.css";
 import { BrowserRouter, Switch, Route } from "react-router-dom";
 import { ApolloClient, InMemoryCache, ApolloProvider } from "@apollo/client";
-import Home from "./pages/Home.js";
-import Query from "./pages/Query.js";
+import Home from "./pages/Home";
+import Query from "./pages/Query";
 
 function App() {
   const client = new ApolloClient({
